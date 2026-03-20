@@ -1,0 +1,40 @@
+body {
+     font-family: Arat, sans-serif;
+
+}
+
+
+/* меню */
+
+nav {
+     
+     margin-top: 20px;
+
+}
+
+
+/* кнопки меню */
+
+nav a {
+   
+    text-decoration: none;
+    background-color: #4CAF50;
+    color:white;
+
+
+    padding: 12px 18px;
+    margin-right: 10px;
+	
+	border-radius: 12px;
+
+    display: inline-blok;
+
+}
+
+
+/* ефект наведення */
+
+nav a:hover {
+    background-color: #2e7d32;
+
+}
